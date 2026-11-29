@@ -26,6 +26,8 @@ Thanks to:
 * [FAQ](#faq)
 * [Contribute](#contribute)
 
+![ut_tracks](https://github.com/julien-blanchard/underground-tapes-soundtrack/blob/main/src/ut.png)
+
 ## Underground Tapes II - Waves From Hell
 | Track | Section | Band | Title | Info | Listen |
 | --- | --- | --- | --- | --- | --- |
