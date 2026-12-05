@@ -145,7 +145,7 @@ Thanks to:
 | --- | --- | --- | --- | --- | --- |
 | 1 | Eppo's dream part I | Storytime | Thor Part I | [Discogs](https://www.discogs.com/release/7302975-Storytime-The-Puzzleman) | [Bandcamp](https://storytime1.bandcamp.com/track/thor) |
 | 2 | Eppo's dream part II | Incursion | Let Fly | [Discogs](https://www.discogs.com/release/10304520-Incursion-In-The-Black-Sand-Shoe) | [YouTube](https://www.youtube.com/watch?v=_L19PPb4Ysk) |
-| 3 | Intro | ?? | ?? | ?? | ?? |
+| 3 | Intro | GT Stringer | Tsunami | [Discogs](https://www.discogs.com/release/19501282-GT-Stringer-Sand-Crack-The-Soundtrack) | ?? |
 | 4 | Starring the North Shore | Grinspoon | Sickfest | [Discogs](https://www.discogs.com/master/144686-Grinspoon-Guide-To-Better-Living) | [YouTube](https://www.youtube.com/watch?v=g5kwi94mhto) |
 | 5 | Pipeline | Storytime | One Freeway Afternoon | [Discogs](https://www.discogs.com/release/5824158-Storytime-Crystal-Journeys) | [Bandcamp](https://storytime1.bandcamp.com/track/one-freeway-afternoon) |
 | 6 | ?? | One Inch Punch | Concept | [Discogs](https://www.discogs.com/release/2087469-Mid-Youth-Crisis-One-Inch-Punch) | [YouTube](https://www.youtube.com/watch?v=ISHjuwSw8aI) |
